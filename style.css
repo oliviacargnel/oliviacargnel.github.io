@@ -1,5 +1,6 @@
 body {
   font-family: Arial;
+  margin: 30px;
 }
 
 header {
@@ -21,6 +22,7 @@ header h1 {
 nav {
   background-color: #f0f0f0;
   padding: 10px;
+  display: flex;
 }
 
 nav a {
@@ -30,12 +32,101 @@ nav a {
   padding: 5px 10px;
   border-radius: 5px;
   transition: background-color 0.3s;
+  letter-spacing: 0.5px;
 }
 
 nav a:hover {
   background-color: #ddd;
 }
 
-nav a:last-child {
+h2 {
+  margin-top: 1.2em;
+  margin-bottom: 0em;
+}
+
+.contact {
+  margin-left: auto;
   margin-right: 0;
+}
+
+/* Styling for toggle-able resume sections */
+details.resume-section {
+  margin: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+}
+
+details.resume-section[open] {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+details.resume-section summary {
+  cursor: pointer;
+  padding: 15px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: start;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+details.resume-section summary:hover {
+  background-color: #f0f0f0;
+}
+
+details.resume-section summary::before {
+  content: "▶";
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+
+details.resume-section[open] summary::before {
+  transform: rotate(90deg);
+}
+
+details.resume-section summary h3 {
+  grid-column: 2;
+  display: inline;
+  margin: 0;
+  font-size: 1.3em;
+}
+
+details.resume-section .subtitle {
+  grid-column: 2;
+  display: inline;
+  margin: 0;
+  font-size: 1.0em;
+  color:#676767
+}
+
+details.resume-section ul {
+  margin: 0;
+  padding: 0 15px 3px 18px;
+  list-style-type: disc;
+  line-height: 1.0;
+}
+
+details.resume-section li {
+  margin: 4px 0;
+   line-height: 0.5;
+   margin-bottom: 25px;
+}
+
+div.org-entry {
+  margin: 4px 40px;
+}
+
+p.org-description {
+  margin-bottom: 20px;
+  font-size: 1.1em
+}
+
+span.role-dates {
+  margin-left: 0.2rem;
+  display: inline-block;
 }
